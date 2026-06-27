@@ -1,0 +1,6 @@
+{
+  "name": "LifeSaver AI",
+  "description": "An autonomous AI productivity companion that proactively helps plan, prioritize, and complete tasks before deadlines are missed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
